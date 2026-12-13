@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Inventory Intelligence Platform concept cover</title>
+  <desc id="desc">A paper-journal style conceptual cover marking the Python FastAPI inventory project as in development, not a product screenshot.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#3f6380" stroke-opacity=".13" stroke-width="1"/>
+    </pattern>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="8" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+      <feComponentTransfer in="gray" result="fade"><feFuncA type="table" tableValues="0 .07"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="fade" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" fill="#f2eadc"/>
+  <rect width="1440" height="900" fill="url(#grid)"/>
+  <g filter="url(#grain)">
+    <path d="M85 115L430 97L446 310L70 326Z" fill="#10263a"/>
+    <text x="115" y="178" fill="#f4eee4" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4">IN DEVELOPMENT</text>
+    <text x="115" y="230" fill="#d2ad68" font-family="Courier New, monospace" font-size="21">PYTHON / BACKEND / DATA</text>
+
+    <text x="90" y="445" fill="#1c1b18" font-family="Georgia, serif" font-size="82" font-weight="700">Inventory</text>
+    <text x="90" y="525" fill="#1c1b18" font-family="Georgia, serif" font-size="82" font-weight="700">Intelligence Platform</text>
+    <path d="M92 550C300 534 480 562 675 542" fill="none" stroke="#865b20" stroke-width="8" stroke-linecap="round"/>
+
+    <g transform="translate(820 155) rotate(1)">
+      <path d="M0 15L465 0L478 555L18 573Z" fill="#e8dfce" stroke="#10263a" stroke-width="3"/>
+      <path d="M56 100H180M245 100H365M180 100H245" fill="none" stroke="#10263a" stroke-width="3"/>
+      <path d="M180 100V230H245M245 100V345H365" fill="none" stroke="#10263a" stroke-width="3" stroke-dasharray="10 8"/>
+      <circle cx="180" cy="100" r="8" fill="#865b20"/>
+      <rect x="45" y="62" width="118" height="76" fill="none" stroke="#10263a" stroke-width="3"/>
+      <rect x="245" y="62" width="130" height="76" fill="none" stroke="#10263a" stroke-width="4"/>
+      <rect x="163" y="230" width="160" height="76" fill="none" stroke="#10263a" stroke-width="3" stroke-dasharray="9 6"/>
+      <path d="M330 332c0-14 80-14 80 0v74c0 14-80 14-80 0z" fill="none" stroke="#10263a" stroke-width="3"/>
+      <ellipse cx="370" cy="332" rx="40" ry="10" fill="none" stroke="#10263a" stroke-width="3"/>
+      <text x="104" y="108" text-anchor="middle" fill="#10263a" font-family="Arial, sans-serif" font-size="18" font-weight="700">WEB</text>
+      <text x="310" y="108" text-anchor="middle" fill="#10263a" font-family="Arial, sans-serif" font-size="18" font-weight="700">FASTAPI</text>
+      <text x="243" y="278" text-anchor="middle" fill="#10263a" font-family="Arial, sans-serif" font-size="18" font-weight="700">DATA / ML</text>
+      <text x="370" y="380" text-anchor="middle" fill="#10263a" font-family="Arial, sans-serif" font-size="16" font-weight="700">POSTGRES</text>
+      <text x="45" y="500" fill="#3f6380" font-family="Courier New, monospace" font-size="17">architecture study / placeholder</text>
+    </g>
+
+    <text x="94" y="680" fill="#585147" font-family="Arial, sans-serif" font-size="28">REST API · relational data · automated processing · demand forecasting</text>
+    <text x="96" y="742" fill="#10263a" font-family="Courier New, monospace" font-size="23">build → test → measure → improve</text>
+    <text x="94" y="815" fill="#865b20" font-family="Georgia, serif" font-style="italic" font-size="24">Concept cover — not a product screenshot</text>
+  </g>
+</svg>

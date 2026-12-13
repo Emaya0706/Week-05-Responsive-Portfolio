@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171715" />
+
+  <title>Emayabarathi KS — Python &amp; Full-Stack Developer</title>
+
+  <!-- Basic SEO -->
+  <meta
+    name="description"
+    content="Portfolio of Emayabarathi KS, a Python and full-stack developer with an MSc in Data Science, building web applications, backend systems and data-driven software."
+  />
+
+  <meta
+    name="keywords"
+    content="Emayabarathi KS, Python Developer, Backend Developer, Full-Stack Developer, Software Engineer, Django Developer, REST API Developer, NestJS, Next.js, PostgreSQL, SQL, Data Science, Machine Learning, Portfolio"
+  />
+
+  <link rel="canonical" href="https://emayabarathi.com/" />
+
+  <!-- Open Graph — WhatsApp / LinkedIn / Facebook -->
+  <meta property="og:type" content="website" />
+
+  <meta
+    property="og:title"
+    content="Emayabarathi KS — Python &amp; Full-Stack Developer"
+  />
+
+  <meta
+    property="og:description"
+    content="Python and full-stack developer with an MSc in Data Science, building web applications, backend systems and data-driven software."
+  />
+
+  <meta property="og:url" content="https://emayabarathi.com/" />
+
+  <meta
+    property="og:image"
+    content="https://emayabarathi.com/images/social-preview.jpg"
+  />
+
+  <meta
+    property="og:image:secure_url"
+    content="https://emayabarathi.com/images/social-preview.jpg"
+  />
+
+  <meta property="og:image:type" content="image/jpeg" />
+
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta
+    property="og:image:alt"
+    content="Emayabarathi KS — Python and Full-Stack Developer portfolio"
+  />
+
+  <meta property="og:site_name" content="Emayabarathi KS Portfolio" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta
+    name="twitter:title"
+    content="Emayabarathi KS — Python &amp; Full-Stack Developer"
+  />
+
+  <meta
+    name="twitter:description"
+    content="Python and full-stack developer with an MSc in Data Science, building web applications, backend systems and data-driven software."
+  />
+
+  <meta
+    name="twitter:image"
+    content="https://emayabarathi.com/images/social-preview.jpg"
+  />
+
+  <meta
+    name="twitter:image:alt"
+    content="Emayabarathi KS — Python and Full-Stack Developer portfolio"
+  />
+
+  <meta name="twitter:url" content="https://emayabarathi.com/" />
+
+  <!-- EM SITE ICONS: browser tab, bookmarks, Chrome/Google favicon and mobile home screen -->
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48x48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <meta name="application-name" content="Emayabarathi KS" />
+  <meta name="apple-mobile-web-app-title" content="Emayabarathi" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Compiled Tailwind CSS. Edit src/tailwind.css, then run npm run build:css. -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emayabarathi KS",
+    "url": "https://emayabarathi.com/",
+    "image": "https://emayabarathi.com/emaya-logo-512.png",
+    "jobTitle": "Python and Full-Stack Developer",
+    "sameAs": [
+      "https://github.com/Emaya0706",
+      "https://www.linkedin.com/in/emayabarathi-ks"
+    ],
+    "knowsAbout": ["Python", "Django", "REST APIs", "JavaScript", "TypeScript", "NestJS", "Next.js", "PostgreSQL", "SQL", "Data Science", "Machine Learning"]
+  }
+  </script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="signature-brand" href="#home" aria-label="Emayabarathi home">
+        <span class="brand-stamp" aria-hidden="true">E</span>
+        <svg class="signature-svg" viewBox="0 0 260 70" role="img" aria-label="Emayabarathi">
+          <path class="signature-stroke" pathLength="1" d="M8 46c26-24 47-33 66-28 11 3 5 15-8 21-10 5-26 7-41 6 16-13 38-20 57-15 12 3 6 13-4 17-10 4-23 5-33 4 21-14 43-18 57-12 8 4 2 11-8 14-6 2-14 3-20 2 15-10 31-13 42-8 8 4 3 10-5 13 13-8 27-9 36-4 5 3 2 8-5 10 11-7 23-8 31-4 6 3 2 8-5 10 12-7 24-8 34-3 5 3 3 8-3 10 10-5 18-5 25-2" />
+        </svg>
+        <span class="brand-text">Emayabarathi</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="top-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#journey" class="nav-link">Background</a>
+        <a href="#stack" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <span class="nav-ink-line" aria-hidden="true"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 01 / INTRO -->
+    <section class="hero paper-section paper-light torn-bottom" id="home" data-section="home">
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="section-print section-print-dark">01 / INTRO</div>
+
+      <div class="hero-shell grid grid-cols-1 items-center gap-[34px] paper-md:gap-12 paper-lg:grid-cols-[1fr_440px] paper-lg:gap-11 paper-xl:grid-cols-[minmax(0,.95fr)_minmax(410px,1.05fr)] paper-wide:grid-cols-[minmax(0,.92fr)_minmax(460px,1.08fr)] paper-wide:gap-[clamp(38px,6vw,92px)]">
+        <div class="hero-copy">
+          <div class="hello-wrap parallax-layer" data-depth="7">
+            <span class="paper-note paper-note-navy hello-note">Hi, I'm</span>
+            <svg class="hand-arrow" viewBox="0 0 150 95" aria-hidden="true">
+              <path pathLength="1" d="M12 18c51 5 78 25 96 58" />
+              <path pathLength="1" d="M94 67l15 10 5-18" />
+            </svg>
+          </div>
+
+          <h1 class="hero-name">Emayabarathi<span class="gold-dot">.</span></h1>
+          <div class="hero-role-block" aria-label="Python Developer, Backend Developer, Full-Stack Developer and Software Engineer">
+            <p class="hero-role-primary"><span class="ink-word" data-ink>Python Developer</span></p>
+            <div class="role-paper tactile-paper" aria-live="polite">
+              <span class="role-paper-prefix" aria-hidden="true">+</span>
+              <span class="role-rotator"><span class="role-current">Backend Developer</span></span>
+            </div>
+            <p class="hero-role-support">with an <em>MSc Data Science</em> Background.</p>
+          </div>
+          <p class="hero-lede">I build reliable web applications and Python-powered systems, combining modern frontend development, backend engineering and data-driven problem solving.</p>
+
+          <div class="hero-actions sm:justify-start grid grid-cols-1 flex-wrap items-stretch gap-2.5 paper-md:flex paper-md:items-start paper-md:gap-3">
+            <a class="paper-button paper-button-primary" href="#work">View My Work <span aria-hidden="true">↗</span></a>
+            <a class="paper-button paper-button-secondary" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="hero-presence" aria-label="Professional links and location">
+            <span class="hero-monogram" aria-hidden="true">E</span>
+            <a class="hero-presence-link" href="https://github.com/Emaya0706" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span>GitHub</span><em>↗</em></a>
+            <a class="hero-presence-link" href="https://www.linkedin.com/in/emayabarathi-ks" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span><em>↗</em></a>
+            <span class="hero-location"><i class="fa-solid fa-location-dot"></i>Currently in London · Relocating to India</span>
+          </div>
+
+          <div class="developer-note paper-scrap tactile-paper parallax-layer" data-depth="5">
+            <span class="developer-symbol">&lt;/&gt;</span>
+            <span>Clean code.<br />Meaningful data.<br />Useful products.</span>
+          </div>
+
+          <p class="tiny-annotation annotation-build">build → test → learn → improve</p>
+        </div>
+
+        <div class="hero-collage parallax-scene" aria-label="Portrait and working notes">
+          <div class="collage-back-sheet parallax-layer" data-depth="2" aria-hidden="true"></div>
+          <div class="portrait-paper parallax-layer" data-depth="5">
+            <img src="images/userA1.png" alt="Emayabarathi KS" width="1459" height="2048" fetchpriority="high" />
+            <span class="tape tape-top" aria-hidden="true"></span>
+          </div>
+
+          <article class="code-fragment graph-paper tactile-paper parallax-layer" data-depth="9" aria-label="Problem solving code note">
+            <span class="fragment-label">PRODUCT LOGIC / 01</span>
+            <pre><code>def solve(problem):
+    data = understand(problem)
+    product = build(data)
+    return impact(product)</code></pre>
+          </article>
+
+          <article class="chart-fragment tactile-paper parallax-layer" data-depth="7" aria-label="Data chart illustration">
+            <span class="fragment-label">SIGNAL / DATA</span>
+            <svg class="chart-svg" viewBox="0 0 230 120" aria-hidden="true">
+              <path class="chart-grid" d="M10 20H220M10 50H220M10 80H220M10 110H220M35 10V115M85 10V115M135 10V115M185 10V115" />
+              <path class="chart-line" pathLength="1" d="M16 99 48 88 78 91 112 64 143 69 175 42 216 22" />
+              <circle class="chart-dot" cx="216" cy="22" r="4" />
+            </svg>
+          </article>
+
+          <span class="tape tape-small parallax-layer" data-depth="10" aria-hidden="true"></span>
+          <span class="tiny-annotation annotation-coordinates">51.5072° N / 0.1276° W</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / SELECTED WORK -->
+    <section class="work-section paper-section paper-dark torn-top torn-bottom" id="work" data-section="work">
+      <span id="projects" class="anchor-alias" aria-hidden="true"></span>
+      <div class="dark-grain" aria-hidden="true"></div>
+      <div class="section-print section-print-light">02 / SELECTED WORK</div>
+
+      <div class="work-layout grid grid-cols-1 items-start gap-9 paper-lg:grid-cols-[240px_minmax(0,1fr)] paper-xl:grid-cols-[290px_minmax(0,1fr)] paper-xl:gap-[clamp(44px,6vw,86px)]">
+        <aside class="work-intro">
+          <p class="script-kicker ink-word" data-ink>Selected</p>
+          <h2 class="paper-mask-heading"><span>Work</span></h2>
+          <p>Production web applications, backend systems and technical projects that show how I solve practical problems with software.</p>
+          <a class="text-link" href="https://github.com/Emaya0706" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="work-stack grid gap-[22px] paper-md:gap-[30px] paper-lg:gap-[42px]">
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="GMAHSA">
+            <div class="project-photo-reveal">
+              <picture>
+                <source srcset="images/gmahsa-live.webp" type="image/webp" />
+                <img
+                  src="images/gmahsa-live.png"
+                  alt="GMAHSA student membership and administration platform homepage"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">01</span>
+            </div>
+
+            <div class="project-copy">
+              <div class="project-meta">Python &amp; Django Development · Live Production Platform</div>
+
+              <h3>GMAHSA — Student Membership Platform</h3>
+
+              <p>
+                A live Django/PostgreSQL platform for the Government Medical Allied
+                Health Science Students Welfare Association (GMAHSA), centralizing
+                student registration, membership management, payments, events,
+                documents and role-based administration. I integrated Razorpay,
+                OTP verification and transactional email across the core workflows.
+              </p>
+
+              <div class="paper-tags flex flex-wrap gap-1.5">
+                <span>Python</span>
+                <span>Django</span>
+                <span>PostgreSQL</span>
+                <span>Razorpay</span>
+              </div>
+
+              <a
+                class="project-arrow-link"
+                href="https://gmahssa.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Application <span aria-hidden="true">↗</span>
+              </a>
+
+              <span class="project-status-ink">LIVE / PRODUCTION</span>
+            </div>
+          </article>
+
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="Billing & Business Operations Software">
+            <div class="project-photo-reveal project-concept-cover">
+              <img
+                src="images/billing-business-operations.png"
+                alt="Billing and Business Operations Software dashboard concept for an in-development small-business platform"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">02</span>
+            </div>
+
+            <div class="project-copy">
+              <div class="project-meta">Freelance Software Project · In Development</div>
+
+              <h3>Billing &amp; Business Operations Software</h3>
+
+              <p>
+                A full-stack billing and business operations platform currently
+                in development for small businesses. The V1 is structured around
+                customer and product/service management, invoicing, payments,
+                outstanding balances, inventory, expenses and reporting, using
+                a modular backend and relational PostgreSQL data model.
+              </p>
+
+              <div class="paper-tags flex flex-wrap gap-1.5">
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>Django</span>
+                <span>PostgreSQL</span>
+                <span>REST API</span>
+                <span>Python</span>
+              </div>
+
+              <span class="project-status-ink">IN DEVELOPMENT</span>
+            </div>
+          </article>
+
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="Airline Revenue Management">
+            <div class="project-photo-reveal">
+              <picture>
+                <source srcset="images/airline-revenue-management-card.webp" type="image/webp" />
+                <img src="images/airline-revenue-management-card.png" alt="Airline revenue management machine learning project visual" width="1440" height="900" loading="lazy" decoding="async" />
+              </picture>
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">03</span>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta">MSc Dissertation · Python &amp; Machine Learning</div>
+              <h3>Airline Revenue Management</h3>
+              <p>A predictive analytics project for airline demand and ticket-pricing analysis using 98,619 records and 24 features. I handled preprocessing, feature preparation and model evaluation across Random Forest, XGBoost and LSTM; XGBoost produced the strongest result with R² ≈ 0.9725 and RMSE ≈ 55.15.</p>
+              <div class="paper-tags flex flex-wrap gap-1.5"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>XGBoost</span><span>Random Forest</span><span>LSTM</span></div>
+              <a class="project-arrow-link" href="https://github.com/Emaya0706/Airline_Revenue_management.git" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="Aarman Photos">
+            <div class="project-photo-reveal">
+              <picture>
+                <source srcset="images/aarman-photos.webp" type="image/webp" />
+                <img src="images/aarman-photos.png" alt="Aarman Photos photography portfolio homepage featuring London city photography" width="1440" height="900" loading="lazy" decoding="async" />
+              </picture>
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">04</span>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta">Freelance Web Project</div>
+              <h3>Aarman Photos — Photography Portfolio</h3>
+              <p>A production photography portfolio for publishing galleries and receiving enquiries without editing code. I built it with Next.js, Sanity CMS and Mailgun and deployed it on Vercel.</p>
+              <div class="paper-tags flex flex-wrap gap-1.5"><span>Next.js</span><span>Sanity CMS</span><span>Mailgun</span><span>Vercel</span></div>
+              <a class="project-arrow-link" href="https://client-photos.vercel.app/" target="_blank" rel="noopener noreferrer">Live Site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="Crestoz">
+            <div class="project-photo-reveal">
+              <picture>
+                <source srcset="images/crestoz-website.webp" type="image/webp" />
+                <img src="images/crestoz-website.png" alt="Crestoz web development studio homepage" width="1440" height="900" loading="lazy" decoding="async" />
+              </picture>
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">05</span>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta">Production Web Project</div>
+              <h3>Crestoz — Studio Website</h3>
+              <p>Designed and built the public studio website and client-facing interface work using Next.js, React, TypeScript and Tailwind CSS. The work focused on responsive UI, clear service communication and Vercel deployment.</p>
+              <div class="paper-tags flex flex-wrap gap-1.5"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Vercel</span></div>
+              <a class="project-arrow-link" href="https://cresto3.vercel.app" target="_blank" rel="noopener noreferrer">Live Site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-paper-card tactile-paper grid grid-cols-1 paper-xl:grid-cols-[minmax(330px,46%)_1fr] paper-wide:grid-cols-[minmax(360px,48%)_minmax(0,1fr)]" data-project="XOKing">
+            <div class="project-photo-reveal">
+              <picture>
+                <source srcset="images/xoking-card.webp" type="image/webp" />
+                <img src="images/xoking-card.png" alt="XOKing multiplayer tic-tac-toe game interface" width="1440" height="900" loading="lazy" decoding="async" />
+              </picture>
+              <span class="project-paper-mask" aria-hidden="true"></span>
+              <span class="project-index">06</span>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta">Team Software Project · Godot &amp; Nakama</div>
+              <h3>XOKing — Multiplayer Tic-Tac-Toe</h3>
+              <p>A real-time 11×11 multiplayer game built with Godot, GDScript and Nakama Server. I worked on interface behaviour and multiplayer flow for the published application.</p>
+              <div class="paper-tags flex flex-wrap gap-1.5"><span>Godot</span><span>GDScript</span><span>Nakama</span></div>
+              <a class="project-arrow-link" href="https://github.com/Emaya0706/Xoking_game_using_GodotEngine.git" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / STORY -->
+    <section class="story-section paper-section paper-light torn-top" id="about" data-section="about">
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="section-print section-print-dark">03 / STORY</div>
+
+      <div class="story-grid grid grid-cols-1 items-center gap-[30px] paper-md:grid-cols-2 paper-md:gap-[34px] paper-lg:grid-cols-[minmax(280px,.9fr)_1.1fr] paper-xl:grid-cols-[minmax(250px,.85fr)_1fr_minmax(260px,.9fr)] paper-wide:grid-cols-[minmax(280px,.9fr)_minmax(340px,1.05fr)_minmax(300px,.95fr)] paper-wide:gap-[clamp(32px,5vw,68px)]">
+        <div class="story-photo-stage">
+          <div class="story-grid-paper" aria-hidden="true"></div>
+          <figure class="paper-photo story-photo tactile-paper">
+            <picture>
+              <source srcset="images/user2b-story.webp" type="image/webp" />
+              <img src="images/user2b-story.png" alt="Emayabarathi KS working portrait used in the background story collage" width="960" height="1200" loading="lazy" decoding="async" />
+            </picture>
+            <span class="paperclip" aria-hidden="true"></span>
+            <span class="photo-tape" aria-hidden="true"></span>
+          </figure>
+          <div class="hand-note tactile-paper">Build carefully.<br />Solve clearly.<br />Keep learning.</div>
+          <span class="story-calculation">API → DATA → PRODUCT<br />v0.1 / iterate</span>
+        </div>
+
+        <div class="story-copy">
+          <p class="script-kicker ink-word" data-ink>Background</p>
+          <h2>Software development backed by strong data foundations.</h2>
+          <p>I build web applications and backend systems with Python, Django, TypeScript, Next.js and PostgreSQL. My recent work includes a live Django association platform, an in-development billing and business operations system, production websites and applied data projects.</p>
+          <p>I hold an MSc in Data Science from the University of East London and a B.Tech in Information Technology from University College of Engineering, Trichy. The combination gives me practical software-development experience alongside Python, SQL, data processing and machine-learning knowledge.</p>
+        </div>
+
+        <div class="story-facts">
+          <article class="fact-row">
+            <span class="fact-icon"><i class="fa-solid fa-compass-drafting"></i></span>
+            <div><h3>Python &amp; Backend Development</h3><p>Django, APIs, databases, authentication and production-oriented application logic.</p></div>
+          </article>
+          <article class="fact-row">
+            <span class="fact-icon"><i class="fa-solid fa-code"></i></span>
+            <div><h3>Full-Stack Development</h3><p>Next.js, TypeScript, Django, APIs, responsive interfaces and deployment.</p></div>
+          </article>
+          <article class="fact-row">
+            <span class="fact-icon"><i class="fa-solid fa-chart-line"></i></span>
+            <div><h3>Data Science Foundation</h3><p>Analytics, machine learning and data-informed problem solving.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / JOURNEY -->
+    <section class="journey-section paper-section paper-graph torn-top torn-bottom" id="journey" data-section="journey">
+      <div class="section-print section-print-dark">04 / JOURNEY</div>
+      <div class="journey-shell">
+        <div class="journey-heading">
+          <p class="script-kicker ink-word" data-ink>Journey</p>
+          <h2>Learning, building, then shipping.</h2>
+          <p>The path is not a corporate ladder. It is a sequence of stronger problems, better tools and more responsibility.</p>
+        </div>
+
+        <div class="journey-board" aria-label="Education and builder journey">
+          <svg class="journey-line" viewBox="0 0 1060 370" preserveAspectRatio="none" aria-hidden="true">
+            <path class="journey-path" pathLength="1" d="M70 92H326C368 92 370 148 370 184V260H628C674 260 678 216 678 178V122H990" />
+            <circle cx="70" cy="92" r="8" />
+            <circle cx="370" cy="260" r="8" />
+            <circle cx="678" cy="122" r="8" />
+            <circle cx="990" cy="122" r="8" />
+          </svg>
+
+          <article class="milestone milestone-1"><span>2019–2023</span><h3>B.Tech IT</h3><p>Software foundations, web development and problem solving.</p></article>
+          <article class="milestone milestone-2"><span>2024–2025</span><h3>MSc Data Science</h3><p>Analytics, modelling, machine learning and data-driven thinking.</p></article>
+          <article class="milestone milestone-3"><span>2026</span><h3>Production Work</h3><p>Client-facing applications, production websites and the live GMAHSA platform.</p></article>
+          <article class="milestone milestone-4"><span>NOW</span><h3>Software Engineering Focus</h3><p>Maintaining a live Django platform while developing a full-stack billing and business operations system.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / STACK -->
+    <section class="stack-section paper-section paper-navy torn-top torn-bottom" id="stack" data-section="stack">
+      <span id="skills" class="anchor-alias" aria-hidden="true"></span>
+      <div class="dark-grain" aria-hidden="true"></div>
+      <div class="section-print section-print-light">05 / STACK</div>
+      <div class="stack-shell">
+        <div class="stack-heading">
+          <p class="script-kicker ink-word" data-ink>Core</p>
+          <h2>Stack</h2>
+          <p>Focused tools I use to build, connect and ship products.</p>
+        </div>
+
+        <div class="stack-groups grid grid-cols-1 gap-2 phone:grid-cols-2 paper-md:gap-3.5 paper-lg:grid-cols-3 paper-xl:grid-cols-5">
+          <article class="stack-group">
+            <h3>Languages</h3>
+            <div>
+              <span>Python</span>
+              <span>SQL</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="stack-group">
+            <h3>Backend</h3>
+            <div>
+              <span>Django</span>
+              <span>REST APIs</span>
+              <span>NestJS</span>
+            </div>
+          </article>
+
+          <article class="stack-group">
+            <h3>Frontend</h3>
+            <div>
+              <span>Next.js</span>
+            </div>
+          </article>
+
+          <article class="stack-group">
+            <h3>Data &amp; Database</h3>
+            <div>
+              <span>PostgreSQL</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-learn</span>
+              <span>XGBoost</span>
+            </div>
+          </article>
+
+          <article class="stack-group">
+            <h3>Tools</h3>
+            <div>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Linux</span>
+              <span>Vercel</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="blueprint-paper tactile-paper">
+          <div class="blueprint-title">SYSTEM ARCHITECTURE / WORKING SKETCH</div>
+          <div class="blueprint-subtitle">web app · backend API · relational data</div>
+          <svg class="blueprint-svg" viewBox="0 0 980 350" role="img" aria-label="Hand-drawn full-stack business application architecture showing a user request through a web application, backend API and PostgreSQL, with business workflow and reporting branches">
+            <defs>
+              <marker id="bp-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+                <path d="M0,0 L8,4 L0,8 z" class="bp-arrowhead" />
+              </marker>
+              <marker id="bp-arrow-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+                <path d="M0,0 L8,4 L0,8 z" class="bp-arrowhead-gold" />
+              </marker>
+            </defs>
+
+            <circle id="bp-flow-dot" class="bp-flow-dot" cx="142" cy="124" r="5" aria-hidden="true" />
+
+            <g class="bp-tech-marks" aria-hidden="true">
+              <text x="26" y="34">01 / REQUEST PATH</text>
+              <text x="802" y="34">x: 0980 / y: 0350</text>
+              <path d="M932 45h18M941 36v18" />
+              <text x="245" y="323">{ api : business }</text>
+            </g>
+
+            <path id="bp-user-web" class="bp-connector bp-primary" pathLength="1" marker-end="url(#bp-arrow)" d="M142 124 C175 124 184 124 220 124" />
+            <path id="bp-web-api" class="bp-connector bp-primary" pathLength="1" marker-end="url(#bp-arrow)" d="M374 124 C410 124 425 124 466 124" />
+            <path id="bp-api-db" class="bp-connector bp-primary" pathLength="1" marker-end="url(#bp-arrow)" d="M636 124 C682 124 698 124 744 124" />
+            <path id="bp-api-worker" class="bp-connector bp-secondary bp-gold-start" pathLength="1" marker-end="url(#bp-arrow-gold)" d="M551 168 C551 190 551 202 551 222" />
+            <path id="bp-worker-data" class="bp-connector bp-secondary" pathLength="1" marker-end="url(#bp-arrow)" d="M632 258 C657 258 674 258 700 258" />
+            <path id="bp-data-ml" class="bp-connector bp-secondary" pathLength="1" marker-end="url(#bp-arrow)" d="M802 258 C826 258 838 258 858 258" />
+
+            <g class="bp-connector-labels" aria-hidden="true">
+              <text x="174" y="111">REQUEST</text>
+              <text x="407" y="111">JSON</text>
+              <text x="680" y="111">QUERY</text>
+              <text x="563" y="198">WORKFLOW</text>
+              <text x="660" y="246">PAYMENTS /</text>
+            </g>
+
+            <g class="bp-node bp-user" data-bp-node="user">
+              <path class="bp-node-shape bp-dashed" d="M44 96 L132 94 L138 151 L40 154 Z" />
+              <circle class="bp-port" cx="140" cy="124" r="4" />
+              <text class="bp-node-title" x="89" y="126">USER</text>
+              <text class="bp-node-index" x="48" y="108">01</text>
+            </g>
+
+            <g class="bp-node bp-web bp-major" data-bp-node="web">
+              <path class="bp-node-shape" d="M220 87 L370 89 L374 159 L217 157 Z" />
+              <path class="bp-corner" d="M230 98h18M230 98v12M362 146h-18M362 146v-12" />
+              <circle class="bp-port" cx="218" cy="124" r="4" />
+              <circle class="bp-port" cx="374" cy="124" r="4" />
+              <text class="bp-node-title" x="296" y="119">WEB APP</text>
+              <text class="bp-node-note" x="296" y="139">browser + interface</text>
+              <text class="bp-node-index" x="228" y="104">02</text>
+            </g>
+
+            <g class="bp-node bp-fastapi bp-major" data-bp-node="fastapi">
+              <path class="bp-node-shape bp-strong" d="M466 78 L631 82 L636 163 L461 166 Z" />
+              <path class="bp-inner-line" d="M473 88 L624 91 L628 153 L470 156 Z" />
+              <circle class="bp-port" cx="463" cy="124" r="4" />
+              <circle class="bp-port bp-port-gold" cx="635" cy="124" r="5" />
+              <circle class="bp-port bp-port-gold" cx="551" cy="168" r="5" />
+              <text class="bp-node-title bp-fastapi-title" x="550" y="115">BACKEND API</text>
+              <text class="bp-node-note" x="550" y="137">REST + application logic</text>
+              <text class="bp-node-index" x="478" y="98">03</text>
+              <path class="bp-gold-mark" d="M608 93l8 7 10-14" />
+            </g>
+
+            <g class="bp-node bp-db bp-major" data-bp-node="postgresql">
+              <ellipse class="bp-db-top" cx="828" cy="94" rx="75" ry="15" />
+              <path class="bp-db-body" d="M753 94V150C753 159 787 166 828 166C869 166 903 159 903 150V94" />
+              <path class="bp-db-ring" d="M753 118C753 127 787 134 828 134C869 134 903 127 903 118" />
+              <circle class="bp-port" cx="749" cy="124" r="4" />
+              <text class="bp-node-title" x="828" y="113">POSTGRESQL</text>
+              <text class="bp-node-note" x="828" y="148">persistent data</text>
+            </g>
+
+            <g class="bp-python-group" aria-label="Business workflow branch">
+              <path class="bp-group-bracket" d="M454 218 C443 218 443 224 443 234 V298 C443 308 448 312 458 312 M926 218 C937 218 937 224 937 234 V298 C937 308 932 312 922 312" />
+              <text class="bp-group-label" x="690" y="325">BUSINESS WORKFLOW PATH</text>
+
+              <g class="bp-node bp-worker bp-major" data-bp-node="worker">
+                <path class="bp-node-shape bp-dashed" d="M470 226 L628 224 L632 289 L467 292 Z" />
+                <circle class="bp-port bp-port-gold" cx="551" cy="223" r="5" />
+                <circle class="bp-port" cx="633" cy="258" r="4" />
+                <text class="bp-node-title" x="550" y="252">DOMAIN SERVICE</text>
+                <text class="bp-node-note" x="550" y="272">business workflows</text>
+              </g>
+
+              <g class="bp-node bp-data" data-bp-node="processing">
+                <path class="bp-node-shape" d="M700 229 L800 226 L803 289 L696 291 Z" />
+                <circle class="bp-port" cx="697" cy="258" r="4" />
+                <circle class="bp-port" cx="804" cy="258" r="4" />
+                <text class="bp-node-title bp-small-title" x="750" y="250">PAYMENTS /</text>
+                <text class="bp-node-title bp-small-title" x="750" y="267">INVENTORY</text>
+              </g>
+
+              <g class="bp-node bp-ml" data-bp-node="ml">
+                <path class="bp-node-shape bp-dashed" d="M858 228 L925 232 L923 289 L854 286 Z" />
+                <circle class="bp-port" cx="855" cy="258" r="4" />
+                <text class="bp-node-title bp-small-title" x="890" y="249">REPORTING /</text>
+                <text class="bp-node-title bp-small-title" x="890" y="267">OPERATIONS</text>
+                <path class="bp-gold-star" d="M916 217l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" />
+              </g>
+            </g>
+
+            <g class="bp-hand-notes" aria-hidden="true">
+              <text x="132" y="76" transform="rotate(-3 132 76)">request travels here →</text>
+              <text x="575" y="210" transform="rotate(4 575 210)">async</text>
+              <text x="790" y="314" transform="rotate(-2 790 314)">process + report</text>
+            </g>
+
+            <g class="bp-legend" aria-hidden="true">
+              <text x="48" y="290">— request</text>
+              <text x="48" y="307">- - workflow / data</text>
+              <circle cx="48" cy="321" r="3" />
+              <text x="58" y="324">processing</text>
+            </g>
+          </svg>
+
+          <div class="blueprint-mobile" aria-label="Full-stack business application architecture">
+            <div class="bp-mobile-node bp-mobile-user"><strong>USER</strong></div>
+            <div class="bp-mobile-link"><span>REQUEST</span><i>↓</i></div>
+            <div class="bp-mobile-node"><strong>WEB APP</strong><small>browser + interface</small></div>
+            <div class="bp-mobile-link"><span>JSON</span><i>↓</i></div>
+            <div class="bp-mobile-node bp-mobile-fastapi"><strong>BACKEND API</strong><small>REST + application logic</small></div>
+            <div class="bp-mobile-link"><span>QUERY</span><i>↓</i></div>
+            <div class="bp-mobile-node bp-mobile-db"><strong>POSTGRESQL</strong><small>persistent data</small></div>
+            <div class="bp-mobile-branch-label">↳ business workflow path</div>
+            <div class="bp-mobile-node bp-mobile-worker"><strong>DOMAIN SERVICE</strong><small>business workflows</small></div>
+            <div class="bp-mobile-link bp-mobile-dashed"><i>↓</i></div>
+            <div class="bp-mobile-node"><strong>PAYMENTS / INVENTORY</strong></div>
+            <div class="bp-mobile-link bp-mobile-dashed"><i>↓</i></div>
+            <div class="bp-mobile-node"><strong>REPORTING / OPERATIONS</strong></div>
+            <div class="bp-mobile-note">process + report</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT -->
+    <section class="contact-section paper-section paper-light torn-top" id="contact" data-section="contact">
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="section-print section-print-dark">06 / CONTACT</div>
+      <div class="contact-shell grid grid-cols-1 items-start gap-6 paper-md:grid-cols-[1fr_1.4fr] paper-md:gap-[34px] paper-lg:grid-cols-[220px_1fr] paper-xl:grid-cols-[220px_1fr_290px] paper-wide:grid-cols-[250px_minmax(0,1fr)_320px] paper-wide:gap-[clamp(32px,5vw,70px)]">
+        <div class="connect-note tactile-paper">
+          <span class="script-contact ink-word" data-ink>Let's Connect</span>
+        </div>
+
+        <div class="contact-copy">
+          <h2>Let's build something useful.</h2>
+          <p>I’m open to Python, backend, full-stack and software engineering opportunities, technical collaborations and interesting software projects.</p>
+          <div class="contact-lines">
+            <a href="mailto:emayab08@gmail.com"><i class="fa-regular fa-envelope"></i> emayab08@gmail.com</a>
+            <a href="https://www.linkedin.com/in/emayabarathi-ks" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+            <a href="https://github.com/Emaya0706" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+            <span><i class="fa-solid fa-location-dot"></i> London, UK · Relocating to India</span>
+          </div>
+        </div>
+
+        <div class="contact-action">
+          <button type="button" class="paper-cta contact-open" aria-haspopup="dialog" aria-controls="contactModal">Send Me a Message <span aria-hidden="true">↗</span></button>
+          <p class="contact-action-note">For roles, collaborations or technical conversations.</p>
+        </div>
+      </div>
+
+      <dialog class="contact-modal" id="contactModal" aria-labelledby="contactModalTitle">
+        <div class="contact-modal-backdrop" data-close-modal></div>
+        <div class="contact-modal-panel tactile-paper" role="document">
+          <button type="button" class="contact-modal-close" aria-label="Close contact form" data-close-modal>×</button>
+          <div class="contact-modal-head">
+            <span class="contact-modal-kicker">Contact Form</span>
+            <h3 id="contactModalTitle">Send Me a Message</h3>
+            <p>Share the role, project or problem you want to discuss. Prefer email? <a class="contact-direct-link" href="mailto:emayab08@gmail.com">emayab08@gmail.com</a></p>
+          </div>
+          <form class="contact-form-modern contact-form-modal" id="contactForm" autocomplete="off" aria-label="Contact form">
+            <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <input type="hidden" name="_subject" value="New portfolio contact — emayabarathi.com" />
+            <input type="hidden" name="_template" value="box" />
+            <input type="hidden" name="source" value="Emayabarathi portfolio" />
+            <div class="form-row grid grid-cols-1 gap-0 paper-md:grid-cols-2 paper-md:gap-3">
+              <label for="name">Name *<input type="text" name="name" id="name" required autocomplete="name" /></label>
+              <label for="email">Email *<input type="email" name="email" id="email" required autocomplete="email" /></label>
+            </div>
+            <label for="phone">Phone (optional)<input id="phone" type="tel" name="phone" autocomplete="tel" /></label>
+            <label for="message">Message *<textarea name="message" id="message" required placeholder="Tell me about the role, project or technical problem you want to discuss."></textarea></label>
+            <div class="contact-modal-actions">
+              <button type="submit" class="paper-button paper-button-primary contact-submit" id="contactSubmit">
+                <span class="contact-submit-label">Send Message</span>
+                <span class="contact-submit-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button type="button" class="paper-button paper-button-secondary" data-close-modal>Close</button>
+            </div>
+            <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+            <p class="contact-privacy-note">Your details are used only to reply to this message.</p>
+          </form>
+        </div>
+      </dialog>
+    </section>
+
+      <footer class="paper-footer flex-wrap flex flex-col items-start justify-between gap-1.5 paper-md:flex-row paper-md:items-center paper-md:gap-6">
+        <span class="footer-signature">Emayabarathi.</span>
+        <span>Python Developer · Full-Stack Developer · MSc Data Science</span>
+        <nav class="footer-social" aria-label="Social profiles">
+          <a href="https://github.com/Emaya0706" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/emayabarathi-ks" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
+        <span>&copy; 2026 Emayabarathi KS.</span>
+      </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
